@@ -90,7 +90,7 @@ function DashboardHome({ setActiveMenu }) {
           />
           <ModuleCard
             title="I-Card"
-            desc="Store info required for student ID cards."
+            desc="Store info required for Enrollment No. cards."
             onClick={() => setActiveMenu("I-Card")}
           />
           <ModuleCard

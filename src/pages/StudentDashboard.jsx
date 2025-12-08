@@ -29,7 +29,7 @@ export default function StudentDashboard({ student, onLogout }) {
     <StudentLayout studentName={name} onLogout={onLogout}>
       <div className="space-y-6 max-w-5xl mx-auto">
         <section className="grid gap-4 sm:grid-cols-3">
-          <InfoCard label="Student ID" value={id} />
+          <InfoCard label="Enrollment No." value={id} />
           <InfoCard
             label="Overall Attendance"
             value={

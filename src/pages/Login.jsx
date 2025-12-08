@@ -14,7 +14,7 @@
 //     }
 
 //     if (role === "student" && !studentId.trim()) {
-//       alert("Please enter student ID");
+//       alert("Please enter Enrollment No.");
 //       return;
 //     }
 
@@ -88,7 +88,7 @@
 //               {role === "student" && (
 //                 <div className="space-y-1">
 //                   <label className="block text-xs text-slate-300">
-//                     Student ID / Roll No
+//                     Enrollment No. / Roll No
 //                   </label>
 //                   <input
 //                     type="text"
@@ -146,7 +146,7 @@ export default function Login({ onLogin }) {
     }
 
     if (role === "student" && !studentId.trim()) {
-      alert("Please enter student ID");
+      alert("Please enter Enrollment No.");
       return;
     }
 
@@ -274,7 +274,7 @@ export default function Login({ onLogin }) {
                 {role === "student" && (
                   <div className="space-y-1">
                     <label className="block text-xs text-slate-300">
-                      Student ID / Roll No
+                      Enrollment No. / Roll No
                     </label>
                     <input
                       type="text"
